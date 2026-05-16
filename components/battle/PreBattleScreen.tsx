@@ -69,7 +69,7 @@ export default function PreBattleScreen({
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
         >
-          <FighterPortrait config={matchup.red.portraitConfig} size="lg" animated />
+          <FighterPortrait config={matchup.red.portraitConfig} photoUrl={matchup.red.photoUrl} size="lg" animated />
           <div className="text-center">
             <GlowText text={matchup.red.name} color="#FF3030" glowColor="#FF6060" size="xl" as="p" />
             <p className="font-rajdhani text-xs text-red-team/60 tracking-wider uppercase mt-1">
@@ -106,7 +106,7 @@ export default function PreBattleScreen({
           animate={{ x: 0, opacity: 1 }}
           transition={{ duration: 0.5, ease: 'easeOut' }}
         >
-          <FighterPortrait config={matchup.blue.portraitConfig} size="lg" animated />
+          <FighterPortrait config={matchup.blue.portraitConfig} photoUrl={matchup.blue.photoUrl} size="lg" animated />
           <div className="text-center">
             <GlowText text={matchup.blue.name} color="#1E90FF" glowColor="#60C0FF" size="xl" as="p" />
             <p className="font-rajdhani text-xs text-blue-team/60 tracking-wider uppercase mt-1">

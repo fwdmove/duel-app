@@ -20,8 +20,8 @@ function buildCustomTeam(defaults: Fighter[], editorSlots: EditorSubmitData['red
   return defaults.map((fighter, i) => {
     const slot = editorSlots[i]
     const abilities = generateAbilities(
-      slot.abilities.map((desc, j) => ({
-        name: fighter.abilities[j]?.name ?? '',
+      slot.abilities.map(desc => ({
+        name: '',   // always generate a fresh name from the description
         description: desc,
       }))
     )

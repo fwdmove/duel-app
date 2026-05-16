@@ -62,7 +62,7 @@ export default function FighterBattleCard({
       >
         {/* Portrait */}
         <div className="pt-4 pb-2 relative">
-          <FighterPortrait config={fighter.portraitConfig} size="md" animated={!isKO} />
+          <FighterPortrait config={fighter.portraitConfig} photoUrl={fighter.photoUrl} size="md" animated={!isKO} />
           <HitEffect trigger={hitTrigger} color={side === 'red' ? '#FF3030' : '#1E90FF'} team={side} />
         </div>
 

@@ -70,7 +70,7 @@ export default function RoundResultScreen({
             borderRadius: 12,
           }}
         >
-          <FighterPortrait config={winnerFighter.portraitConfig} size="lg" animated />
+          <FighterPortrait config={winnerFighter.portraitConfig} photoUrl={winnerFighter.photoUrl} size="lg" animated />
         </div>
         <GlowText text={winnerFighter.name} color={winColor} glowColor={winGlow} size="2xl" as="p" />
         <p className="font-rajdhani text-xs text-white/40 uppercase tracking-wider">

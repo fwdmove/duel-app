@@ -138,7 +138,7 @@ export default function VictoryScreen({ winner, score, results, teams, onPlayAga
                       boxShadow: `0 0 20px 6px ${winColor}40`,
                     }}
                   >
-                    <FighterPortrait config={fighter.portraitConfig} size="sm" animated />
+                    <FighterPortrait config={fighter.portraitConfig} photoUrl={fighter.photoUrl} size="sm" animated />
                   </div>
                   <p
                     className="font-cinzel text-xs text-center"
